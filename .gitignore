@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*-backups/
+fp-info-cache
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# CAD temp
+~$*
+*.lck
