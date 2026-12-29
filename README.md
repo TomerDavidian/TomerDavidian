@@ -4,7 +4,6 @@
 *Hardware, Multi-Layer PCB Design & RF/mmWave Systems*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tomer--davidian-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomer-davidian/)
-[![Email](https://img.shields.io/badge/Email-tomerdavidian07%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tomerdavidian07@gmail.com)
 
 ---
 
